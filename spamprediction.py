@@ -30,15 +30,18 @@ new_email_vector = vectorizer.transform(new_email)
 prediction = model.predict(new_email_vector)  # OUTPUT
 
 print(f"Spam Prediction: {'Spam' if prediction[0] == 1 else 'Not Spam'}")
+
 # Output: Spam Prediction: Spam
 # /////////////////////
 
-new_email = [" deadline next week you won prize project"]
+# new_email = [" deadline next week you won prize project"]
 
-new_email_vector = vectorizer.transform(new_email)
-print("new_email_vector",new_email_vector)
-prediction = model.predict(new_email_vector)
-print("prediction",prediction)
+# new_email_vector = vectorizer.transform(new_email)
+# print("new_email_vector",new_email_vector)
+# prediction = model.predict(new_email_vector)
+# print("prediction",prediction)
 
-print("Spam" if prediction[0] == 1 else "Not Spam")
+# print("Spam" if prediction[0] == 1 else "Not Spam")
+# print(f"Spam Prediction: {'Spam' if prediction[0] == 1 else 'Not Spam'}")
+
 
